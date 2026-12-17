@@ -119,6 +119,16 @@ p { margin: 0 0 1em; }
 .price { font-family: var(--serif); font-size: 1.9rem; font-weight: 700; color: var(--gold-2); }
 .per { font-size: .84rem; color: var(--muted); }
 
+/* Quantity */
+.buy-row { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.buy-row__label { font-size: .85rem; color: var(--muted); }
+.buy-row__total { margin-left: auto; font-weight: 600; color: var(--gold-2); }
+.qty { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; }
+.qty__btn { background: none; border: 0; color: var(--gold-2); width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; border-radius: 50%; }
+.qty__btn:hover { background: rgba(212,175,95,.12); }
+.qty__btn:disabled { opacity: .35; cursor: not-allowed; background: none; }
+.qty__val { min-width: 28px; text-align: center; font-weight: 600; }
+
 /* Split */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .split__media img { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); }
