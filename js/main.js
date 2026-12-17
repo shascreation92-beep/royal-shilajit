@@ -32,10 +32,45 @@
       buy.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
     }
 
-    minus.addEventListener("click", function () { if (qty > 1) { qty--; update(); } });
-    plus.addEventListener("click", function () { if (qty < MAX_QTY) { qty++; update(); } });
+    function bump() {
+      totalEl.classList.remove("is-bump");
+      void totalEl.offsetWidth;
+      totalEl.classList.add("is-bump");
+    }
+
+    minus.addEventListener("click", function () { if (qty > 1) { qty--; update(); bump(); } });
+    plus.addEventListener("click", function () { if (qty < MAX_QTY) { qty++; update(); bump(); } });
     update();
   });
+
+  /* ---------- Scroll reveal ---------- */
+  var reveals = document.querySelectorAll("[data-reveal]");
+  var groups = new Map();
+  reveals.forEach(function (el) {
+    var parent = el.parentElement;
+    var i = groups.get(parent) || 0;
+    el.style.setProperty("--d", Math.min(i, 5) * 0.12 + "s");
+    groups.set(parent, i + 1);
+  });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* ---------- Header on scroll ---------- */
+  var header = document.querySelector(".header");
+  function onScroll() { header.classList.toggle("is-scrolled", window.scrollY > 20); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
   /* ---------- Mobile menu ---------- */
   var nav = document.getElementById("nav");
