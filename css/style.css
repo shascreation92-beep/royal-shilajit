@@ -81,7 +81,7 @@ p { margin: 0 0 1em; }
 
 /* Hero */
 .hero { position: relative; min-height: min(88vh, 760px); display: flex; align-items: center; overflow: hidden; }
-.hero__bg { position: absolute; inset: 0; background: url("../img/hero.svg") center 40% / cover no-repeat; transform: scale(1.04); }
+.hero__bg { position: absolute; inset: 0; background: url("../img/hero.webp") center 40% / cover no-repeat; transform: scale(1.04); }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(11,10,8,.92) 0%, rgba(11,10,8,.65) 45%, rgba(11,10,8,.15) 100%), linear-gradient(0deg, var(--black) 0%, transparent 30%); }
 .hero__content { position: relative; z-index: 2; padding: 80px 0; max-width: 1160px; }
 .hero h1 { font-size: clamp(2.4rem, 6.5vw, 4.6rem); font-weight: 700; }

@@ -4,8 +4,8 @@
   var WHATSAPP = "447359990688";
   var STORAGE_KEY = "rs_cart_v1";
   var PRODUCTS = {
-    "resin-15": { name: "Shilajit Resin 15g", price: 8.99, img: "img/product.svg" },
-    "resin-30": { name: "Shilajit Resin 30g", price: 13.99, img: "img/product-info.svg" }
+    "resin-15": { name: "Shilajit Resin 15g", price: 8.99, img: "img/product.webp" },
+    "resin-30": { name: "Shilajit Resin 30g", price: 13.99, img: "img/product-info.webp" }
   };
 
   var $ = function (id) { return document.getElementById(id); };

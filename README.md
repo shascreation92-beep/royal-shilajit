@@ -20,7 +20,7 @@ Website for **Royal Shilajit**, purified Himalayan shilajit resin from Gilgit-Ba
 index.html      Page markup
 css/style.css   Styles
 js/main.js      Basket, WhatsApp checkout, mobile menu
-img/            Product, hero and logo images (SVG-wrapped WebP)
+img/            Product, hero and logo images (WebP)
 ```
 
 ## Hosting
