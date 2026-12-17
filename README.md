@@ -10,8 +10,7 @@ Website for **Royal Shilajit**, purified Himalayan shilajit resin from Gilgit-Ba
 
 ## Features
 - Responsive layout for mobile, tablet and desktop
-- Basket drawer with quantity controls (saved in the browser)
-- Checkout sends the order as a WhatsApp message to +44 7359 990688
+- "Buy on WhatsApp" button on each product opens WhatsApp to +44 7359 990688 with the order pre-filled
 - Supplement facts, how-to-use, FAQ and UK food supplement statements
 - No build step: plain HTML, CSS and JavaScript
 
@@ -19,7 +18,7 @@ Website for **Royal Shilajit**, purified Himalayan shilajit resin from Gilgit-Ba
 ```
 index.html      Page markup
 css/style.css   Styles
-js/main.js      Basket, WhatsApp checkout, mobile menu
+js/main.js      Mobile menu
 img/            Product, hero and logo images (WebP)
 ```
 
